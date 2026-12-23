@@ -185,3 +185,5 @@ wandb_agent_gpu*.pid
 wandb/*
 models/*
 exports/*
+data/NN_Filtering/prefixes/*
+figures/
